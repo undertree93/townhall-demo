@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI-Driven SDLC — concept animation</title>
+<style>
+  :root{
+    --ink:#0d1220; --ink-2:#4a5468; --line:#dfe3ea;
+    --bg:#f6f7f9; --card:#ffffff; --accent:#1f5f9e;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --ink:#e8ecf3; --ink-2:#99a3b5; --line:#262d3b; --bg:#0b0e14; --card:#121722; --accent:#6aa9e0; }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+       font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+  .wrap{max-width:1080px;margin:0 auto;padding:40px 20px 64px}
+  h1{font-size:26px;letter-spacing:-.02em;margin:0 0 6px}
+  .sub{color:var(--ink-2);margin:0 0 28px;font-size:15px}
+  .player{background:var(--card);border:1px solid var(--line);border-radius:10px;
+          overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.05)}
+  video{display:block;width:100%;height:auto;background:#000}
+  .steps{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 0;padding:0;list-style:none}
+  .steps li{border:1px solid var(--line);border-radius:999px;padding:5px 12px;
+            font-size:13px;color:var(--ink-2);background:var(--card)}
+  .note{margin-top:28px;padding-top:18px;border-top:1px solid var(--line);
+        color:var(--ink-2);font-size:13px}
+  a{color:var(--accent)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>AI-Driven SDLC</h1>
+  <p class="sub">Concept animation — how a delivery pipeline runs end to end, from one business intention to production.</p>
+
+  <div class="player">
+    <video controls preload="metadata" playsinline>
+      <source src="townhall_v4.mp4" type="video/mp4">
+      Your browser cannot play this video inline.
+    </video>
+  </div>
+
+  <ul class="steps">
+    <li>1 · Intention</li><li>2 · Requirement</li><li>3 · Architecture</li>
+    <li>4 · Experience</li><li>5 · App design</li><li>6 · Split to Jira</li>
+    <li>7 · Coding Harness</li><li>8 · Pre-release</li><li>9 · Release</li>
+    <li>10 · Retrofit</li><li>11 · RCA</li>
+  </ul>
+
+  <p class="note">
+    All data, IDs and results shown in the animation are illustrative.
+    It is a concept piece and does not depict an official system of any institution.
+  </p>
+</div>
+</body>
+</html>
